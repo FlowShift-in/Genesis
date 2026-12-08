@@ -1,0 +1,11 @@
+{
+  "name": "Notify my channel",
+  "description": "Post a short message to my team channel. Input: text.",
+  "method": "POST",
+  "url": "https://hooks.example.com/services/REPLACE-WITH-YOUR-WEBHOOK",
+  "headers": {},
+  "body": "{\"text\": \"{{text}}\"}",
+  "bodyType": "json",
+  "enabled": true,
+  "approval": true
+}

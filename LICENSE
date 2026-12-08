@@ -1,0 +1,40 @@
+IRIS Genesis — licence for this repository
+
+This repository is a public replica for releases and documentation. It does not contain the source
+code of IRIS Genesis. Two different licences apply to what you find here.
+
+1. Documentation and example files
+
+Copyright (c) 2026 IRIS X AI
+
+The documentation and example files in this repository (README.md, SECURITY.md, the docs/ folder,
+the examples/ folder and the assets/ folder) are licensed under the MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of these files, to
+deal in them without restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies, and to permit persons to whom they are
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the files.
+
+THE FILES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE FILES OR THE USE OR OTHER DEALINGS IN THE FILES.
+
+2. The IRIS Genesis application, installers and update packages
+
+Copyright (c) 2026 IRIS X AI. All rights reserved.
+
+The IRIS Genesis application, the installers and update files attached to this repository's
+Releases, and the IRIS Genesis name and logo are proprietary to IRIS X AI. They are not covered by
+the MIT License above, and they are not open source. No source code is published or licensed here.
+
+Use of the application is governed by the IRIS X AI Terms of use (https://irisxai.in/terms) and
+requires a valid IRIS Genesis licence. Except as those terms or applicable law allow, you may not
+copy, modify, redistribute, rent, reverse engineer, decompile or disassemble the application, or
+remove or work around its licence checks.
+
+Bundled third-party components keep their own licences, which ship with the application.

@@ -1,6 +1,8 @@
-node_modules
-dist
-out
+# Installers and update files belong on the Releases page, not in the repository.
+*.exe
+*.blockmap
+latest.yml
+dist/
+node_modules/
 .DS_Store
-.eslintcache
-*.log*
+*.log

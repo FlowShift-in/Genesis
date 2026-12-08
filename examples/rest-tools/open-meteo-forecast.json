@@ -1,0 +1,11 @@
+{
+  "name": "Hourly forecast",
+  "description": "Hourly temperature forecast for the next day at a latitude and longitude. Inputs: lat, lon (decimal degrees).",
+  "method": "GET",
+  "url": "https://api.open-meteo.com/v1/forecast?latitude={{lat}}&longitude={{lon}}&hourly=temperature_2m&forecast_days=1",
+  "headers": {},
+  "body": "",
+  "bodyType": "json",
+  "enabled": true,
+  "approval": false
+}
